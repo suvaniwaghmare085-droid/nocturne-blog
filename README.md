@@ -205,4 +205,4 @@ B.Tech CSE — Data Science & Machine Learning
 
 ---
 
-\<p align="center">   \<strong>NOCTURNE 🌙\</strong>   \<br />   \<i>Every thought deserves a place to exist.\</i> \</p>
+<p align="center">   <strong>NOCTURNE 🌙</strong>   <br />   <i>Every thought deserves a place to exist.</i> </p>
